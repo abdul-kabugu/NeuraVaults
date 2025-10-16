@@ -1,0 +1,74 @@
+---
+id: 0
+name: Testnet deployment
+network: testnet
+stacks-node: "https://api.testnet.hiro.so"
+bitcoin-node: "http://blockstack:blockstacksystem@bitcoind.testnet.stacks.co:18332"
+plan:
+  batches:
+    - id: 0
+      transactions:
+        - contract-publish:
+            contract-name: sip-010-trait
+            expected-sender: ST3CC2E8Q38R6S4P8A5JKZZ2T15CJEG6HG44ZME4M
+            cost: 6714825
+            path: "contracts\\sip-010-trait.clar"
+            anchor-block-only: true
+            clarity-version: 3
+        - contract-publish:
+            contract-name: asset
+            expected-sender: ST3CC2E8Q38R6S4P8A5JKZZ2T15CJEG6HG44ZME4M
+            cost: 6720887
+            path: "contracts\\asset.clar"
+            anchor-block-only: true
+            clarity-version: 3
+        - contract-publish:
+            contract-name: strategy-trait
+            expected-sender: ST3CC2E8Q38R6S4P8A5JKZZ2T15CJEG6HG44ZME4M
+            cost: 6720887
+            path: "contracts\\strategy-trait.clar"
+            anchor-block-only: true
+            clarity-version: 3
+        - contract-publish:
+            contract-name: compound-strategy
+            expected-sender: ST3CC2E8Q38R6S4P8A5JKZZ2T15CJEG6HG44ZME4M
+            cost: 6768175
+            path: "contracts\\compound-strategy.clar"
+            anchor-block-only: true
+            clarity-version: 3
+        - contract-publish:
+            contract-name: keeper
+            expected-sender: ST3CC2E8Q38R6S4P8A5JKZZ2T15CJEG6HG44ZME4M
+            cost: 6762112
+            path: "contracts\\keeper.clar"
+            anchor-block-only: true
+            clarity-version: 3
+        - contract-publish:
+            contract-name: sbtc-vault
+            expected-sender: ST3CC2E8Q38R6S4P8A5JKZZ2T15CJEG6HG44ZME4M
+            cost: 6804550
+            path: "contracts\\sbtc-vault.clar"
+            anchor-block-only: true
+            clarity-version: 3
+        - contract-publish:
+            contract-name: simple-yield-strategy
+            expected-sender: ST3CC2E8Q38R6S4P8A5JKZZ2T15CJEG6HG44ZME4M
+            cost: 6760900
+            path: "contracts\\simple-yield-strategy.clar"
+            anchor-block-only: true
+            clarity-version: 3
+        - contract-publish:
+            contract-name: vault
+            expected-sender: ST3CC2E8Q38R6S4P8A5JKZZ2T15CJEG6HG44ZME4M
+            cost: 6809400
+            path: "contracts\\vault.clar"
+            anchor-block-only: true
+            clarity-version: 3
+        - contract-publish:
+            contract-name: vault-fuzz
+            expected-sender: ST3CC2E8Q38R6S4P8A5JKZZ2T15CJEG6HG44ZME4M
+            cost: 6759687
+            path: "contracts\\vault-fuzz.clar"
+            anchor-block-only: true
+            clarity-version: 3
+      epoch: "3.2"

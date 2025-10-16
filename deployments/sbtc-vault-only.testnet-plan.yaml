@@ -1,0 +1,32 @@
+---
+id: 1
+name: sBTC Vault Only - Testnet deployment
+network: testnet
+stacks-node: "https://api.testnet.hiro.so"
+bitcoin-node: "http://blockstack:blockstacksystem@bitcoind.testnet.stacks.co:18332"
+plan:
+  batches:
+    - id: 0
+      transactions:
+        - contract-publish:
+            contract-name: sip-010-trait-1
+            expected-sender: ST3CC2E8Q38R6S4P8A5JKZZ2T15CJEG6HG44ZME4M
+            cost: 6714825
+            path: "contracts\\sip-010-trait.clar"
+            anchor-block-only: true
+            clarity-version: 3
+        - contract-publish:
+            contract-name: strategy-trait-1
+            expected-sender: ST3CC2E8Q38R6S4P8A5JKZZ2T15CJEG6HG44ZME4M
+            cost: 6720887
+            path: "contracts\\strategy-trait.clar"
+            anchor-block-only: true
+            clarity-version: 3
+        - contract-publish:
+            contract-name: sbtc-vault
+            expected-sender: ST3CC2E8Q38R6S4P8A5JKZZ2T15CJEG6HG44ZME4M
+            cost: 6804550
+            path: "contracts\\sbtc-vault.clar"
+            anchor-block-only: true
+            clarity-version: 3
+      epoch: "3.2"
